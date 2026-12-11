@@ -1,0 +1,4 @@
+@echo off
+tittle Discord Tool
+Peso.exe 
+pause
